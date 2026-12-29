@@ -1,73 +1,80 @@
-titulo: "Desarrollo y Configuración de Servidores"
+
+**Desarrollo y Configuración de Servidores**
 
   descripcion: >
     Soy configurador de servidores de Minecraft y estoy en constante
     aprendizaje. Me dedico a que los servidores sean funcionales,
-    estables y estén optimizados para que los jugadores tengan una
-    buena experiencia. También ayudo con la gestión del staff y
+    estables y estén optimizados para ofrecer una buena experiencia
+    a los jugadores. También ayudo con la gestión del staff y
     la organización de la comunidad.
 
-  experiencia_tecnica:
+  **experiencia_tecnica:**
 
     configuracion_y_mantenimiento:
-      - "Corrección de archivos .yml"
-      - "Traducción de mensajes"
-      - "Reparación de plugins dañados"
-      - "Reparación de WorldGuard"
-      - "Uso de TAB y gestión de variables"
-      - "Configuración completa de Tebex"
-      - "Gestión de rangos, prefijos y bloqueo de comandos"
-      - "LuckPerms: creación y configuración de grupos"
-      - "LuckPerms: asignación y gestión de permisos"
-      - "LuckPerms: configuración de herencias y jerarquías"
-      - "Creación de prefijos personalizados para rangos"
-      - "Personalización de rangos, colores y formatos"
-      - "Configuración de permisos y ventajas por rango"
-      - "Integración de rangos con TAB y otros plugins"
+      - Corrección de archivos .yml
+      - Traducción de mensajes
+      - Reparación de plugins dañados
+      - Reparación de WorldGuard
+      - Uso de TAB y gestión de variables
+      - Configuración completa de Tebex
+      - Gestión de rangos, prefijos y bloqueo de comandos
+      - LuckPerms: creación y configuración de grupos
+      - LuckPerms: asignación y gestión de permisos
+      - LuckPerms: configuración de herencias y jerarquías
+      - Creación de prefijos personalizados para rangos
+      - Personalización de rangos, colores y formatos
+      - Configuración de permisos y ventajas por rango
+      - Integración de rangos con TAB y otros plugins
 
-    nota_rangos: >
+  **nota_rangos**
       Realizo la configuración y personalización de rangos,
       incluyendo prefijos, colores, formatos y permisos.
       No realizo la creación de texturas personalizadas.
 
-    mobs_y_jefes:
-      - "MythicMobs: configuración de mobs y jefes personalizados"
-      - "MythicMobs: creación y configuración de drops"
-      - "InfernalMobs: ajustes de dificultad y drops"
-      - "InfernalMobs: efectos especiales en objetos"
-      - "MeteoritesPro: personalización y ampliación del loot de meteoritos"
-      - "MeteoritesPro: incorporación de armas, armaduras y gemas"
-      - "MeteoritesPro: personalización de nombres, lore e IDs de ítems"
+  **mobs_y_jefes**
+      - MythicMobs: configuración de mobs y jefes personalizados
+      - MythicMobs: creación y configuración de drops
+      - InfernalMobs: ajustes de dificultad y drops
+      - InfernalMobs: efectos especiales en objetos
+      - MeteoritesPro: personalización y ampliación del loot de meteoritos
+      - MeteoritesPro: incorporación de armas, armaduras y gemas
+      - MeteoritesPro: personalización de nombres, lore e IDs de ítems
+      - Creación de mods personalizados usando los vanilla con drop personalizado
+  **nota**
+      va ser sin textura custom solo con la del juego 
 
-    construccion_y_proteccion:
-      - "WorldEdit: construcción y edición de terreno"
-      - "WorldEdit: copiado y pegado de estructuras"
-      - "WorldGuard: gestión y protección de regiones"
-      - "WorldGuard: reparación de conflictos de flags y permisos"
+  **construccion_y_proteccion**
+      - WorldEdit: construcción y edición de terreno
+      - WorldEdit: copiado y pegado de estructuras
+      - WorldGuard: gestión y protección de regiones
+      - WorldGuard: reparación de conflictos de flags y permisos
+      - Contrucción de mapas tipo de modalidades de islas sencillos o mas o menos decorados 
 
-    otros_sistemas:
-      - "Personalización de ítems con ItemEdit e ItemTag"
-      - "Configuración de eventos KOTH"
-      - "Creación de portales con MyPortals"
-      - "Compatibilidad Bedrock-Java"
-      - "Configuración de sistemas de hologramas"
+  **otros_sistemas**
+      - Personalización de ítems con ItemEdit e ItemTag
+      - Creación de ítems con nombres y efectos
+      - Configuración de eventos KOTH
+      - Creación de portales con MyPortals
+      - Compatibilidad Bedrock-Java
+      - Configuración de sistemas de hologramas
 
-  gestion_y_comunidad:
-    - "Coordinación de moderadores y managers"
-    - "Organización de roles y protocolos de trabajo"
-    - "Configuración de Discord"
-    - "Creación de canales"
-    - "Resolución de conflictos y atención al jugador"
-    - "Mantenimiento del orden dentro del servidor"
+  **gestion_y_comunidad**
+    - Coordinación de moderadores y managers
+    - Organización de roles y protocolos de trabajo
+    - Configuración de Discord
+    - Creación de canales
+    - Resolución de conflictos y atención al jugador
+    - Mantenimiento del orden dentro del servidor
 
   contenido:
     plataformas:
-      - "YouTube"
-      - "Instagram"
-      - "Facebook"
-      - "TikTok"
+      - YouTube
+      - Instagram
+      - Facebook
+      - TikTok
 
-  objetivo: >
+  **objetivo**
     Si buscas a alguien que sepa solucionar problemas técnicos
     y que también se preocupe por el funcionamiento del servidor
     y la experiencia de su comunidad, estoy disponible para colaborar.
+
