@@ -10,7 +10,7 @@
 
   **experiencia_tecnica:**
 
-  **configuracion_y_mantenimiento**
+    configuracion_y_mantenimiento:
       - Corrección de archivos .yml
       - Traducción de mensajes
       - Reparación de plugins dañados
@@ -66,7 +66,7 @@
     - Resolución de conflictos y atención al jugador
     - Mantenimiento del orden dentro del servidor
 
-  **contenido**
+  contenido:
     plataformas:
       - YouTube
       - Instagram
