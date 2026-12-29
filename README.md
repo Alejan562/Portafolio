@@ -1,4 +1,3 @@
-
 # Desarrollo y Configuración de Servidores
 
 ## Descripción
@@ -37,7 +36,7 @@ Soy configurador de servidores de Minecraft y estoy en constante aprendizaje. Me
 - MeteoritesPro: personalización de nombres, lore e IDs de ítems
 - Creación de mobs personalizados usando los del juego y drops personalizados
 
-> **Nota:** No utilizo texturas personalizadas; uso las del juego.
+> **Nota:** Configuro mobs, objetos y recompensas sin texturas personalizadas. Puedo personalizar sus nombres y lore, incluidos colores RGB, usando las texturas del juego.
 
 ### Construcción y protección
 
@@ -47,10 +46,17 @@ Soy configurador de servidores de Minecraft y estoy en constante aprendizaje. Me
 - WorldGuard: reparación de conflictos de flags y permisos
 - Construcción de mapas para modalidades de islas, desde diseños sencillos hasta otros más decorados
 
-### Otros sistemas
+### Ítems y personalización
 
 - Personalización de ítems con ItemEdit e ItemTag
-- Creación de ítems con nombres y efectos
+- Creación de ítems con nombres y lore personalizados
+- Aplicación de colores RGB a nombres y lore
+- Configuración de efectos y atributos en objetos
+- Personalización con las texturas originales del juego
+- No realizo la creación ni modificación de texturas personalizadas
+
+### Otros sistemas
+
 - Configuración de eventos KOTH
 - Creación de portales con MyPortals
 - Compatibilidad entre Bedrock y Java
@@ -77,3 +83,4 @@ Plataformas:
 ## Objetivo
 
 Si buscas a alguien que sepa solucionar problemas técnicos y que también se preocupe por el funcionamiento del servidor y la experiencia de su comunidad, estoy disponible para colaborar.
+
