@@ -1,59 +1,73 @@
-# Portafolio: Desarrollo y Configuración de Servidores
+titulo: "Desarrollo y Configuración de Servidores"
 
-Soy configurador de servidores de Minecraft y estoy en constante aprendizaje. Me dedico a que los servidores sean funcionales, estables y estén optimizados para que los jugadores tengan una buena experiencia. No solo me encargo de que los plugins funcionen, también ayudo con la gestión del equipo de staff y la organización de la comunidad.
+  descripcion: >
+    Soy configurador de servidores de Minecraft y estoy en constante
+    aprendizaje. Me dedico a que los servidores sean funcionales,
+    estables y estén optimizados para que los jugadores tengan una
+    buena experiencia. También ayudo con la gestión del staff y
+    la organización de la comunidad.
 
----
+  experiencia_tecnica:
 
-## 🛠️ Experiencia Técnica y Plugins
-Tengo experiencia configurando y reparando entornos de servidor. Me enfoco en dejar las cosas bien hechas para evitar errores futuros.
+    configuracion_y_mantenimiento:
+      - "Corrección de archivos .yml"
+      - "Traducción de mensajes"
+      - "Reparación de plugins dañados"
+      - "Reparación de WorldGuard"
+      - "Uso de TAB y gestión de variables"
+      - "Configuración completa de Tebex"
+      - "Gestión de rangos, prefijos y bloqueo de comandos"
+      - "LuckPerms: creación y configuración de grupos"
+      - "LuckPerms: asignación y gestión de permisos"
+      - "LuckPerms: configuración de herencias y jerarquías"
+      - "Creación de prefijos personalizados para rangos"
+      - "Personalización de rangos, colores y formatos"
+      - "Configuración de permisos y ventajas por rango"
+      - "Integración de rangos con TAB y otros plugins"
 
-**Configuración y Mantenimiento:**
-- Corrección de archivos `.yml`
-- Traducción de mensajes
-- Reparación de plugins dañados
-- Reparación de **WorldGuard**
-- Uso de **TAP** y gestión de variables
-- Configuración completa de **Tebex**
-- Gestión de rangos, prefijos y bloqueo de comandos
+    nota_rangos: >
+      Realizo la configuración y personalización de rangos,
+      incluyendo prefijos, colores, formatos y permisos.
+      No realizo la creación de texturas personalizadas.
 
-**Mobs y Jefes:**
-- **MythicMobs**: configuración de mobs, jefes personalizados y creación de drops
-- **InfernalMobs**: ajustes de dificultad, creación de drops y añadido de efectos especiales a los objetos
+    mobs_y_jefes:
+      - "MythicMobs: configuración de mobs y jefes personalizados"
+      - "MythicMobs: creación y configuración de drops"
+      - "InfernalMobs: ajustes de dificultad y drops"
+      - "InfernalMobs: efectos especiales en objetos"
+      - "MeteoritesPro: personalización y ampliación del loot de meteoritos"
+      - "MeteoritesPro: incorporación de armas, armaduras y gemas"
+      - "MeteoritesPro: personalización de nombres, lore e IDs de ítems"
 
-**Construcción y Protección:**
-- **WorldEdit**: construcción, edición de terreno y copiado/pegado de estructuras
-- **WorldGuard**: gestión de regiones, protección de zonas y reparación de conflictos de flags y permisos
+    construccion_y_proteccion:
+      - "WorldEdit: construcción y edición de terreno"
+      - "WorldEdit: copiado y pegado de estructuras"
+      - "WorldGuard: gestión y protección de regiones"
+      - "WorldGuard: reparación de conflictos de flags y permisos"
 
-**Otros Sistemas:**
-- Personalización de ítems con **ItemEdit** e **ItemTag**
-- Configuración de eventos **KOTH**
-- Creación de portales con **MyPortals**
-- Compatibilidad **Bedrock-Java**
-- Sistemas de hologramas
+    otros_sistemas:
+      - "Personalización de ítems con ItemEdit e ItemTag"
+      - "Configuración de eventos KOTH"
+      - "Creación de portales con MyPortals"
+      - "Compatibilidad Bedrock-Java"
+      - "Configuración de sistemas de hologramas"
 
----
+  gestion_y_comunidad:
+    - "Coordinación de moderadores y managers"
+    - "Organización de roles y protocolos de trabajo"
+    - "Configuración de Discord"
+    - "Creación de canales"
+    - "Resolución de conflictos y atención al jugador"
+    - "Mantenimiento del orden dentro del servidor"
 
-## 👥 Gestión y Comunidad
-Un servidor técnico sin una buena gestión no dura mucho. Por eso, también me encargo de:
+  contenido:
+    plataformas:
+      - "YouTube"
+      - "Instagram"
+      - "Facebook"
+      - "TikTok"
 
-- Coordinación de moderadores y managers
-- Organización de roles y protocolos de trabajo
-- Configuración profesional de Discord
-- Creación de canales
-- Resolución de conflictos y atención al jugador
-- Mantenimiento del orden dentro del servidor
-
----
-
-## 📱 Contenido
-Estoy compartiendo mi progreso y configuraciones en redes. Puedes ver mi trabajo aquí:
-
-- YouTube
-- Instagram
-- Facebook
-- TikTok
-
----
-
-**Objetivo:**
-Si buscas a alguien que sepa arreglar los problemas técnicos y que además le importe que el servidor funcione bien para la comunidad, estoy disponible para colaborar.
+  objetivo: >
+    Si buscas a alguien que sepa solucionar problemas técnicos
+    y que también se preocupe por el funcionamiento del servidor
+    y la experiencia de su comunidad, estoy disponible para colaborar.
